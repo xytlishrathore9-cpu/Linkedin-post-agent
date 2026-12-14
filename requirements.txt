@@ -1,4 +1,3 @@
-GROQ_API_KEY = "gsk_your_actual_groq_api_key_here"
-LINKEDIN_CLIENT_ID = "86xxxxxxxxxxxx"
-LINKEDIN_CLIENT_SECRET = "WPL_AP1.xxxxxxxxxxxxxxxx"
-LINKEDIN_REDIRECT_URI = "https://your-app-name.streamlit.app"
+streamlit
+groq
+requests
